@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fallen World - A Divine Narrative</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    
+    <!-- Scripture Navigation Layer -->
+    <div class="scripture-overlay">
+        <div class="scripture-container">
+            <div class="scripture-passage">
+                <span class="verse-number">Genesis 3:24</span>
+                <p>"Humanity has wandered into the void, separated from the Source of life"</p>
+            </div>
+            <div class="scripture-passage" style="animation-delay: 2s;">
+                <span class="verse-number">Isaiah 64:6</span>
+                <p>"We have all become like one who is unclean, and all our righteous acts are like filthy rags"</p>
+            </div>
+            <div class="scripture-passage" style="animation-delay: 4s;">
+                <span class="verse-number">Revelation 21:1</span>
+                <p>"Then I saw a new heaven and a new earth, for the first heaven and the first earth had passed away"</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- HUD Elements -->
+    <div class="hud">
+        <div class="hud-title">FALLEN WORLD</div>
+        <div class="hud-subtitle">A Journey Through Divine Narrative</div>
+        <div class="hud-coords" id="coords">Position: 0, 0, 0</div>
+        <div class="hud-status" id="status">System: Initializing...</div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Generating fallen world...</p>
+            <p class="loading-progress" id="loadingProgress">0%</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="scene.js"></script>
+    <script src="terrain.js"></script>
+    <script src="monolith.js"></script>
+    <script src="spacecraft.js"></script>
+    <script src="atmosphere.js"></script>
+    <script src="controls.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
